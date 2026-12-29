@@ -1,36 +1,30 @@
 # Adam Steen
 
-> Building MCP servers and agentic infrastructure. Flagships: Android-native MCP protocol, validated 3D CAD, live building-code compliance. Every line prompted into existence via Claude Code.
+I build tools that help AI agents follow expert methods in engineering and research. My goal is to make the work easy to check, repeat, and improve.
 
-I ship production AI tooling without writing code by hand. Every repo here was built through [Claude Code](https://claude.com/claude-code) — architecture, implementation, tests, releases. The work below is what comes out the other end of a disciplined prompt-driven process.
+My background is in quality assurance and hardware repair. When a CAD tool says it cut a hole, I want to know whether the part lost the expected volume, whether the hole is in the right place, and whether the bolt will fit. Each question takes a different check. I build those checks into the tools I give an agent.
 
----
+I direct development through Claude Code and Codex. I set the requirements, design the system, and decide what evidence would convince me it works. The agents write the code.
 
-## Production MCP servers
+## What I’m working on
 
-- **[fcp-mcp](https://github.com/dreliq9/fcp-mcp)** — Final Cut Pro MCP. 88 tools across FCPXML editing, live FCP control via AppleScript, ffprobe-backed media analysis, and parametric character puppets.
-- **[caid-mcp](https://github.com/dreliq9/caid-mcp)** + **[CAiD](https://github.com/dreliq9/CAiD)** — Validated 3D CAD modeling for AI agents. `ForgeResult` validation catches silent OCCT failures with volume tracking. Backed directly by OpenCASCADE — no CadQuery dependency.
-- **[archi](https://github.com/dreliq9/archi)** — AI-native architectural design with live IRC-2021 code compliance. TreemapSolver auto-layout, photorealistic interior rendering, multi-format export (SVG, DXF, glTF, IFC).
-- **[adclip](https://github.com/dreliq9/adclip)** — Advertising creative generation (copy, images, video) from structured briefs.
-- **[declip](https://github.com/dreliq9/declip)** — AI-native video editing toolkit with MCP server.
-- **[youtube-mcp-v2](https://github.com/dreliq9/youtube-mcp-v2)** — Disciplined YouTube MCP. Skeleton-first research, validated transcripts, frame extraction, versioned cache.
+**Engineering across disciplines.** I’m building a workflow that connects circuit design, simulation, PCB layout, thermal analysis, mechanical fit, and firmware. A change to a power supply’s layout can change its losses. If the new design needs a larger heat sink, the tools should flag the enclosure fit for another check.
 
-## Agent infrastructure
+**Reproducible research.** I’m building ways to trace a simulation result back to its source data, assumptions, model, and execution environment so someone else can rerun it and challenge the conclusion.
 
-- **[llm-intentions](https://github.com/dreliq9/llm-intentions)** — An open protocol for turning Android apps into MCP tool servers. CapApp model + Hub gateway + experimental Intent Mesh multi-LLM routing. Running in production on a real device.
-- **[empanel](https://github.com/dreliq9/empanel)** — Anti-sycophancy multi-evaluator engine. Lens diversity, isolated weighing, finding fingerprint synthesis. Designed to surface real disagreement instead of laundered consensus.
-- **[qa-hard](https://github.com/dreliq9/qa-hard)** — Claude Code plugin built on empanel. Rigorous multi-evaluator code review with no API key required.
+**AI learning and reasoning.** I’m exploring how models can learn new tasks while retaining earlier skills. When I test a new reasoning tool, I give the same AI unfamiliar problems under three conditions — on its own, with structured notes, and with the tool. I keep the budgets comparable and report where the simpler approach ties or wins.
 
-## In progress
+## Selected public projects
 
-- **specialist-loop** — Dual-loop automated SLM specializer. Loop 1 generates curriculum and training conversations; Loop 2 fine-tunes a small model that compounds domain expertise over time.
-- **kipilot** — KiCad PCB design agent with crowd-sourced design corpus and reputation-tracked auditing. The runtime agent will be the small model trained by specialist-loop — defensible product, not a frontier-model wrapper.
+| Project | What it does |
+| --- | --- |
+| [empanel](https://github.com/dreliq9/empanel) and [qa-hard](https://github.com/dreliq9/qa-hard) | Give reviewers the same code independently so one opinion can’t steer the rest. |
+| [LLM Intentions](https://github.com/dreliq9/llm-intentions) | Lets Android apps offer tools to AI agents through Android Intents and the Model Context Protocol (MCP). |
+| MCP SDKs for [Python](https://github.com/dreliq9/adam-mcp-sdk) and [Zig](https://github.com/dreliq9/adam-mcp-zig) | Give agents a consistent way to validate inputs and handle errors across languages. |
+| [archi](https://github.com/dreliq9/archi) | Generates floor plans and checks layouts against residential building rules. |
+| [youtube-mcp-v2](https://github.com/dreliq9/youtube-mcp-v2) | Helps researchers trace claims back to transcripts and video frames. |
+| [declip](https://github.com/dreliq9/declip) and [fcp-mcp](https://github.com/dreliq9/fcp-mcp) | Turn structured editing instructions into video and support verified edits to Final Cut Pro projects. |
 
 ## Working with me
 
-- Open to consulting engagements on MCP server builds, agent infrastructure, and AI-native tooling.
-- Email: [dreliq9@gmail.com](mailto:dreliq9@gmail.com)
-
----
-
-*Every line of every public repo above was prompted into existence via [Claude Code](https://claude.com/claude-code). The point isn't that AI writes code. The point is that a non-coder with strong process can ship serious infrastructure when the loop is set up right.*
+I’m open to consulting on MCP servers, agent infrastructure, and AI-assisted engineering workflows. [Get in touch](mailto:dreliq9@gmail.com).
